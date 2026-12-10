@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-084954-7045-cooper-rowland-weight-five-singleton-classes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 11$, the number of non-root automorphic conjugacy classes in $F_2=\\langle a,b\\rangle$ of size one whose minimal words have length $n$ and weight $5$ is\n\n$$\\frac{35n^3-645n^2+3988n-8262}{6}.$$",
+          "title": "Cooper–Rowland’s conjecture on non-root weight-five singleton classes in the rank-two free group",
+          "value": "The formula counts a family of automorphism orbits exactly. It refines the paper’s structural classification by minimal length, weight, and number of graph vertices."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 11$，在秩二自由群 $F_2=\\langle a,b\\rangle$ 中，最短代表词长度为 $n$、权重为 $5$、大小为 $1$ 的非根自同构共轭类的数目等于\n\n$$\\frac{35n^3-645n^2+3988n-8262}{6}.$$",
+          "title": "Cooper–Rowland 关于秩二自由群中权重五的非根单点类的猜想",
+          "value": "该公式精确计算一类自同构轨道的个数，为论文给出的图结构分类补上按最短词长度、权重与顶点数细分的计数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Bobbe Cooper",
+          "Eric Rowland"
+        ],
+        "locator": "§5 (Enumeration), printed and PDF p. 21, the unnumbered conjecture beginning “For n ≥ 11”.",
+        "path": "README.md",
+        "prior_credit": "Bobbe Cooper and Eric Rowland posed the conjecture in §5. The fixed TrureTuring archive gives a written proof for the full range n ≥ 11. Its Lean checks cover the five-slot sign records and associated identities. The archive records the formalization of the full orbit count as open.",
+        "revision": "5bb90dece26e2ccbe7b2feafdbd12c406d8cb693",
+        "sha256": "85e7b5909c233e942e9159b6f5a0ff3e72fec1a51cf4d04bac1c7a6f11d2075b"
+      },
+      "state": "preparing",
+      "target_digest": "fc1ffc7e26395b357ba02da8bac299244a7e4c6affb7784ab79453ab1414e78a"
+    }
+  }
 }
