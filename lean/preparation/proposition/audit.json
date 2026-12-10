@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The antecedent is true at eleven, false at ten, and imposes no restriction on parity or upper length.",
+      "clause": "length-domain",
+      "conclusion": "For each admitted n the exact cardinality equation follows as the target claim, with the conjectured positive equality as its direction.",
+      "definitions": "Lengths are natural numbers because they are lengths of words on the four signed basis letters.",
+      "dependencies": "Section 5, p. 21 supplies the threshold. Natural word lengths and the natural comparison in the frozen target express the same interval.",
+      "hypotheses": "Eleven is the sole external numerical lower bound. The weight, non-root and one-vertex conditions are membership criteria of the set being counted.",
+      "nonvacuity": "Eleven is an actual input, and the fixed archive reports 691 eligible orbits at that endpoint.",
+      "quantifiers": "The paper asserts the equality for every integer length n at least eleven. Lean quantifies over every natural n and uses an inclusive implication.",
+      "scope_and_credit": "This is Cooper and Rowland’s weight-five conjecture in the April 2014 version. The separate tied endpoint at ten falls outside its scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A minimum is freely reduced and cyclically reduced. Inverse ends could be removed by conjugation and would contradict minimality in the full orbit.",
+      "clause": "full-orbits-and-minima",
+      "conclusion": "The eligible objects are sets of orbit elements. Two witnesses in the same orbit therefore yield one object in the class count.",
+      "definitions": "FreeGroup on Fin 2 has two basis generators. A Boolean records each sign, and list evaluation multiplies the associated letters in order.",
+      "dependencies": "Section 1, pp. 1–3 identifies the automorphism orbit and minimal reduced representatives. Inner automorphisms belong to the same full group.",
+      "hypotheses": "The witness must realize length n and be shortest in its orbit. Freely cancelling any non-reduced competitor can only shorten its list, and every reduced representative is among the lists considered.",
+      "nonvacuity": "The identity automorphism puts the witness in its own orbit, and Fin 2 with two signs supplies exactly the four letters of the source.",
+      "quantifiers": "Each counted set is the orbit of a witness word. The orbit relation ranges over every multiplicative automorphism, and minimality compares the witness length with every word representing an orbit element.",
+      "scope_and_credit": "The source definitions belong to Cooper and Rowland. The frozen encoding counts full automorphism classes and uses the cosmetic quotient on their vertices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two counts are five and n minus five. At eleven the counts are five and six, so the tied case at ten is excluded by the source bound.",
+      "clause": "weight-five",
+      "conclusion": "The set includes precisely the required weight-five classes among those meeting the other filters, since every minimum in such a class has the same weight.",
+      "definitions": "The Lean filters count letters of each unsigned generator label, including both signs, and the outer min takes the smaller count.",
+      "dependencies": "Section 5, p. 20 proves invariance among minima. The signed-letter representation and the count filters in Target.lean implement the unsigned minimum.",
+      "hypotheses": "The witness length equals n and its word is minimal. The test cooperRowlandWeight w = 5 is imposed on that same witness.",
+      "nonvacuity": "The archive records eligible classes at eleven, where strict minority count five already occurs.",
+      "quantifiers": "The paper defines weight using a minimal word and shows it is independent of that choice. The existential minimal witness in Lean therefore captures a class invariant.",
+      "scope_and_credit": "The authors defined weight and asked the fixed weight-five count. Their broader odd-weight and even-weight observations have their own scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A loop contributes an edge while preserving the number of vertices. Section 2 allows loops, and the Lean definition concerns the vertex set.",
+      "clause": "singleton-vertex",
+      "conclusion": "All minimal words lie in the same J-class as the witness, so the quotient vertex set has cardinality one.",
+      "definitions": "The eight signed permutations come from two basis permutations and two independent signs. Normality of the inner automorphism subgroup gives the stated form for every element of J.",
+      "dependencies": "Section 2, pp. 5–6 defines equivalence modulo J and the vertex set. Target.lean lines 47–55 give that equivalence explicitly on minima.",
+      "hypotheses": "Membership in the same orbit and equality with the base minimum length guarantee the tested word is a minimum. The conjugating element is arbitrary in the rank-two group.",
+      "nonvacuity": "Identity basis permutation, trivial sign changes and the group identity witness the vertex condition for the base word itself.",
+      "quantifiers": "The base minimum supplies one vertex. Every equal-length orbit word is quantified over, and each such word must admit a signed basis permutation of the base followed by conjugation.",
+      "scope_and_credit": "Cooper and Rowland use size for the quotient graph vertex count. The target preserves that measure for every class in the conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The paper sets a subword count to zero when the pattern is longer than the word. Lean uses the same cutoff for two letters, and an admitted orbit has no representative shorter than eleven.",
+      "clause": "non-root",
+      "conclusion": "The exclusion gives exactly the paper’s non-root classes, which are the classes containing no root word.",
+      "definitions": "Cyclic pairs include the closing pair and count the specified pair or its reversed inverse. The root test takes an integer difference, its absolute value and two equalities for the repeated-letter counts.",
+      "dependencies": "Section 1, pp. 3–5 specifies contiguous cyclic counts including inverse words, the root equality and the root-class definition. These align with Target.lean lines 23–45 and 61.",
+      "hypotheses": "The root predicate requires cyclic reduction. The orbit-level condition requires all represented orbit elements to have no representative satisfying that predicate.",
+      "nonvacuity": "The substantive exclusion is applied to a nonempty orbit containing the witness. The fixed archive gives examples counted under the non-root condition.",
+      "quantifiers": "For every word whose evaluation lies in the orbit, the Lean condition excludes that word being a root word. This expresses the absence of any root representative.",
+      "scope_and_credit": "The authors explicitly qualify the p. 21 statement by non-root. The Lean filter preserves the orbit-level condition and the paper’s alternating and root distinctions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At eleven the numerator is 4146 and the source count is 691. The Lean multiplicative equation keeps the same value without integer division.",
+      "clause": "exact-count",
+      "conclusion": "Multiplying the source fraction by the nonzero denominator six gives the same assertion. The Lean cubic uses integer arithmetic with coefficients 35, minus 645, plus 3988 and minus 8262.",
+      "definitions": "Every eligible orbit has a witness on a four-letter alphabet of length n. The set of all such lists is finite, and their orbit images include the entire eligible set.",
+      "dependencies": "The equation uses Nat.card on the subtype of eligible sets, followed by an integer coercion. The paper’s formula is transcribed from §5, p. 21.",
+      "hypotheses": "All four filters apply at once: a minimum of length n, weight five, absence of root words, and exactly one quotient vertex.",
+      "nonvacuity": "The finite cover by fixed-length lists gives an ordinary finite cardinality. The endpoint from the written archive confirms the length bound is used with qualifying orbits.",
+      "quantifiers": "For each n in the whole admitted length range there is one equation in the integer coercion of the eligible orbit cardinality.",
+      "scope_and_credit": "Cooper and Rowland posed the exact enumeration. The pinned TrureTuring archive gives a full written proof, and its recorded finite Lean checks cover supporting calculations.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b05696717d2f37f703643fa5a4ec5919acb6e57da139b6d0bda47d7abf6aeee5",
+  "repository": "lean4human/L4H-20261210-084954-7045-cooper-rowland-weight-five-singleton-classes",
+  "reviewer_operation": "site-review-YJew2vRt4PdfPNeE2SXcXO8h6eNpWChq4JmPWtuPZHc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section 5, p. 21 specifies every length from eleven upward and one exact rational formula for the automorphism orbits with the named length, weight, non-root and size conditions. Sections 1, 2 and 5 supply all definitions. The six byte-anchored clauses account for the domain, the full orbit and minimum, invariant weight, singleton vertex quotient, non-root exclusion and the exact cleared equality.",
+  "source_digest": "85e7b5909c233e942e9159b6f5a0ff3e72fec1a51cf4d04bac1c7a6f11d2075b",
+  "target_id": "proposition"
+}
