@@ -24,6 +24,30 @@
           "value": "该公式精确计算一类自同构轨道的个数，为论文给出的图结构分类补上按最短词长度、权重与顶点数细分的计数。"
         }
       },
+      "review": {
+        "boundary_cases": "The lower endpoint eleven is inclusive and has an archive count of 691. The formula is imposed at every later length. Length ten is outside this conjecture.",
+        "correspondence": {
+          "conclusion": "Its class count is the stated cubic divided by six, encoded by an equal integer numerator after multiplication of the finite cardinality by six.",
+          "correspondence": "Every reduced word has a signed-list representative. The equivalence on its minima is exactly evaluation under a signed basis permutation followed by an inner automorphism, and the pair counts agree with the cyclic definition.",
+          "definitions": "Sections 1, 2 and 5 define full automorphism orbits, minimal length, cyclic counts, roots, the J-quotient vertex set and the invariant weight.",
+          "hypotheses": "The domain is every length at least eleven. A counted orbit has a minimal representative of that length and weight five, contains no root word and has one quotient vertex.",
+          "reviewer": "site-review-YJew2vRt4PdfPNeE2SXcXO8h6eNpWChq4JmPWtuPZHc",
+          "scope": "The frozen target is the p. 21 weight-five conjecture. Its proof obligations use the exact length, class predicates and equality at that location.",
+          "source_statement": "The unnumbered conjecture on p. 21 of arXiv:1307.8216v2 gives the exact count of non-root weight-five singleton classes for every n at least eleven."
+        },
+        "dependencies": "The source-to-target review uses the paper’s definitions and weight invariance. The frozen file imports Mathlib and uses its free group, automorphism and finite cardinality constructions.",
+        "domains": "The word alphabet has two generator labels and two signs. Classes are sets of elements of the full rank-two free group, and n ranges over natural word lengths.",
+        "evidence": {
+          "audit_sha256": "c3f1f64e287c9ed0eb943aa0231c80567220857af2cda384a36629d727396cf9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b05696717d2f37f703643fa5a4ec5919acb6e57da139b6d0bda47d7abf6aeee5"
+        },
+        "nonvacuity": "The admitted interval contains eleven. Every counted orbit has a minimal fixed-length witness, and the finite collection of all such lists covers the set of candidate orbits.",
+        "preparer": "site-publication-5bb90dece26e2ccbe7b2feafdbd12c406d8cb693",
+        "reviewer": "site-review-YJew2vRt4PdfPNeE2SXcXO8h6eNpWChq4JmPWtuPZHc",
+        "source_sha256": "85e7b5909c233e942e9159b6f5a0ff3e72fec1a51cf4d04bac1c7a6f11d2075b",
+        "target_digest": "fc1ffc7e26395b357ba02da8bac299244a7e4c6affb7784ab79453ab1414e78a"
+      },
       "source": {
         "authors": [
           "Bobbe Cooper",
@@ -35,7 +59,7 @@
         "revision": "5bb90dece26e2ccbe7b2feafdbd12c406d8cb693",
         "sha256": "85e7b5909c233e942e9159b6f5a0ff3e72fec1a51cf4d04bac1c7a6f11d2075b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "fc1ffc7e26395b357ba02da8bac299244a7e4c6affb7784ab79453ab1414e78a"
     }
   }
